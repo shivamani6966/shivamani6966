@@ -1,30 +1,65 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Shivamani
-=================================================================================================================================
+<h1 align="center">Hi 👋, I'm Shivamani Mokka</h1>
+<h3 align="center">Frontend Developer · React.js · Tailwind CSS · Bangalore, India</h3>
 
-Full Stack Developer
---------------------
-
-I’m a Full Stack Web Developer with several years of hands-on experience in designing, developing, and deploying dynamic web applications. Over the years, I’ve worked on multiple real-world projects ranging from simple landing pages to fully functional, large-scale web platforms.
-
-I specialize in building clean, responsive, and user-friendly interfaces using modern frontend technologies like React.js, HTML5, CSS3, and JavaScript, and I pair this with powerful backend solutions using Node.js, Express.js, and databases like MongoDB and MySQL. I also have experience integrating APIs, managing authentication systems, and deploying projects using platforms like Vercel, Netlify, and Heroku.
-
-I'm constantly exploring new tools and frameworks to improve my workflow and deliver better solutions. Whether it's developing from scratch or enhancing existing applications, I always aim to write clean, maintainable, and scalable code.
-
-My passion lies in turning ideas into impactful digital experiences. I enjoy solving real-world problems through code, collaborating with teams, and continuously learning in this fast-evolving tech landscape.
-
-* 🌍  I'm based in Bangalore, India
-* ✉️  You can contact me at [mokkashivamani@gmail.com](mailto:mokkashivamani@gmail.com)
-* 🤝  I'm open to collaborating on I'm open to collaborating on: innovative web applications, open-source projects, freelance work, and any creative ideas that involve full stack development or solving real-world problems with technology.
-* ⚡  I believe in writing clean, readable, and efficient code.
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript"/></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python"/></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" width="36" height="36" alt="VS Code" title="VS Code"/></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" title="React"/></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" title="HTML5"/></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" title="CSS3"/></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" title="Sass"/></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" title="TailwindCSS"/></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" title="Bootstrap"/></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" title="MongoDB"/></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" title="NodeJS"/></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" title="Photoshop"/></a><a href="https://www.adobe.com/uk/products/aftereffects.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aftereffects-colored.svg" width="36" height="36" alt="After Effects" title="After Effects"/></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" title="Premiere Pro"/></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" title="Figma"/></a><a href="https://framer.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/framer-colored.svg" width="36" height="36" alt="Framer" title="Framer"/></a><a href="https://www.blender.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/blender-colored.svg" width="36" height="36" alt="Blender" title="Blender"/></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=3%2B+years+building+responsive+web+apps;Figma+to+pixel-perfect+code;Open+to+freelance+projects" alt="3+ years building responsive web apps, open to freelance projects" />
 </p>
 
+<p align="center">
+  <a href="mailto:shivamanimokka.dev24@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://shivamani6966.github.io/Movies-Hub/"><img src="https://img.shields.io/badge/Live_Demo-Movies_Hub-2ea44f?style=for-the-badge" alt="Movies Hub live demo" /></a>
+</p>
 
-### Socials
+## About me
 
-<p align="left"> <a href="https://www.github.com/shivamani6966" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="Github" title="Github" /> </picture> </a></p>
+I'm a frontend developer with **3+ years of experience** designing and building fast, responsive web applications. I turn Figma and Photoshop designs into pixel-perfect interfaces, with care for animation, accessibility and performance.
+
+- Dashboards, chatbot interfaces, gaming platforms and blockchain web portals
+- Reusable UI components that make new features quicker to build
+- Performance work: code splitting, lazy loading, image optimization
+- **Available for freelance:** landing pages, business websites, React apps, Figma to code, redesigns
+
+## Tech stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js_(basic)-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Chrome DevTools](https://img.shields.io/badge/Chrome_DevTools-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square)
+![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square)
+
+**Also:** Context API · Responsive design · Accessibility (WCAG) · Cross-browser testing · Lighthouse · Agile/Scrum
+
+## Featured work
+
+| Project | Built with | Links |
+| --- | --- | --- |
+| **Movies Hub**: explore movies and latest releases | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/Movies-Hub/) · [Code](https://github.com/shivamani6966/Movies-Hub) |
+| **YouTube Clone**: video browsing UI with search | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/youtube-clone-donebyshiva/) · [Code](https://github.com/shivamani6966/youtube-clone-donebyshiva) |
+| **Sign Up & Login**: forms with validation | HTML, CSS, JavaScript | [Code](https://github.com/shivamani6966/Sign-up-and-Login-page) |
+
+## Certifications
+
+- Meta Front-End Developer Professional Certificate (Coursera)
+- Advanced React & Modern Frontend Development (Udemy)
+- Responsive Web Design (freeCodeCamp)
+
+## Let's work together
+
+Have a website or app to build? Email me at **shivamanimokka.dev24@gmail.com**.

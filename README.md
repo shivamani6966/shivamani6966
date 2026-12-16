@@ -58,7 +58,7 @@ I'm a frontend developer with **3+ years of experience** designing and building 
 | **Threadly**: clothing store front with bag | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/shop-threadly/) · [Code](https://github.com/shivamani6966/shop-threadly) |
 | **Movies Hub**: explore movies and latest releases | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/Movies-Hub/) · [Code](https://github.com/shivamani6966/Movies-Hub) |
 | **YouTube Clone**: video browsing UI with search | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/youtube-clone-donebyshiva/) · [Code](https://github.com/shivamani6966/youtube-clone-donebyshiva) |
-| **Sign Up & Login**: forms with validation | HTML, CSS, JavaScript | [Code](https://github.com/shivamani6966/Sign-up-and-Login-page) |
+| **Sign Up & Login**: forms with validation | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/Sign-up-and-Login-page/) · [Code](https://github.com/shivamani6966/Sign-up-and-Login-page) |
 
 ## Certifications
 

@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="mailto:shivamanimokka.dev24@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://shivamani6966.github.io/Movies-Hub/"><img src="https://img.shields.io/badge/Live_Demo-Movies_Hub-2ea44f?style=for-the-badge" alt="Movies Hub live demo" /></a>
 </p>
 
 ## About me
@@ -54,11 +53,8 @@ I'm a frontend developer with **3+ years of experience** designing and building 
 | **CineWave**: movie search and watchlist | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/movies-cinewave/) · [Code](https://github.com/shivamani6966/movies-cinewave) |
 | **Wanderly**: travel site with trip cost calculator | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/travel-wanderly/) · [Code](https://github.com/shivamani6966/travel-wanderly) |
 | **IronPulse**: gym classes and BMI check | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/fitness-ironpulse/) · [Code](https://github.com/shivamani6966/fitness-ironpulse) |
-| **NestFinder**: property listings with EMI calculator | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/realestate-nestfinder/) · [Code](https://github.com/shivamani6966/realestate-nestfinder) |
 | **Threadly**: clothing store front with bag | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/shop-threadly/) · [Code](https://github.com/shivamani6966/shop-threadly) |
-| **Movies Hub**: explore movies and latest releases | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/Movies-Hub/) · [Code](https://github.com/shivamani6966/Movies-Hub) |
 | **YouTube Clone**: video browsing UI with search | HTML, CSS, JavaScript, Tailwind | [Live](https://shivamani6966.github.io/youtube-clone-donebyshiva/) · [Code](https://github.com/shivamani6966/youtube-clone-donebyshiva) |
-| **Sign Up & Login**: forms with validation | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/Sign-up-and-Login-page/) · [Code](https://github.com/shivamani6966/Sign-up-and-Login-page) |
 
 ## Certifications
 

@@ -49,6 +49,7 @@ I'm a frontend developer with **3+ years of experience** designing and building 
 
 | Project | Built with | Links |
 | --- | --- | --- |
+| **3D Artist Portfolio**: 19 ArtStation-verified 3D projects, PBR & AR/VR | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/Portfolio/) · [Code](https://github.com/shivamani6966/Portfolio) |
 | **Spice Route**: restaurant site with menu filters and cart | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/food-spice-route/) · [Code](https://github.com/shivamani6966/food-spice-route) |
 | **CineWave**: movie search and watchlist | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/movies-cinewave/) · [Code](https://github.com/shivamani6966/movies-cinewave) |
 | **Wanderly**: travel site with trip cost calculator | HTML, CSS, JavaScript | [Live](https://shivamani6966.github.io/travel-wanderly/) · [Code](https://github.com/shivamani6966/travel-wanderly) |
